@@ -1,4 +1,0 @@
-# Old URLs redirect to the new policy pages (Cloudflare Pages / Netlify)
-/terms-of-use /terms 301
-/terms-of-use/ /terms 301
-/terms-of-use/index.html /terms 301
